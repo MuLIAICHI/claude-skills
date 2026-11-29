@@ -8,6 +8,10 @@ A **skill** is a folder with one file, `SKILL.md`. The top says what it does and
 
 Copy [`template/SKILL.md`](template/SKILL.md) into `~/.claude/skills/my-skill/SKILL.md`, change the description and the steps, and open Claude Code.
 
+## Plan before you build: the PRD
+
+AI builds what you say, not what you mean. Before any code, I write one page: what it is, what done means, the hard rules, what's not in version 1, and the work cut into slices. Copy [`template/PRD.md`](template/PRD.md), let Claude grill you one question at a time, then give the PRD to your AI at the start of every session.
+
 ## The ones I use, and where they come from
 
 All free. Each link goes to the original author.
