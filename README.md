@@ -12,6 +12,10 @@ Copy [`template/SKILL.md`](template/SKILL.md) into `~/.claude/skills/my-skill/SK
 
 AI builds what you say, not what you mean. Before any code, I write one page: what it is, what done means, the hard rules, what's not in version 1, and the work cut into slices. Copy [`template/PRD.md`](template/PRD.md), let Claude grill you one question at a time, then give the PRD to your AI at the start of every session.
 
+## Make an AI series in Darija
+
+The steps and prompts behind my test episode "Lalla Maticha f l-hanout" (a tomato and a potato arguing about prices): story, characters, voice, motion, edit. All with Claude and ElevenLabs. [Read the guide](guides/ai-darija-series/).
+
 ## The ones I use, and where they come from
 
 All free. Each link goes to the original author.
