@@ -24,6 +24,7 @@ The prompts and links I promise in my videos, one folder per video.
 |---|---|
 | Nod: the free, open source agent from n8n | [videos/nod-n8n-agent](videos/nod-n8n-agent/) |
 | 3 prompts that turn any lesson into a revision sheet | [videos/3-prompts-revision](videos/3-prompts-revision/) |
+| 3 AI skills to learn before 2027 | [videos/3-ai-skills-2027](videos/3-ai-skills-2027/) |
 
 ## The ones I use, and where they come from
 
