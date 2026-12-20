@@ -16,6 +16,15 @@ AI builds what you say, not what you mean. Before any code, I write one page: wh
 
 The steps and prompts behind my test episode "Lalla Maticha f l-hanout" (a tomato and a potato arguing about prices): story, characters, voice, motion, edit. All with Claude and ElevenLabs. [Read the guide](guides/ai-darija-series/).
 
+## From my videos
+
+The prompts and links I promise in my videos, one folder per video.
+
+| Video | Folder |
+|---|---|
+| Nod: the free, open source agent from n8n | [videos/nod-n8n-agent](videos/nod-n8n-agent/) |
+| 3 prompts that turn any lesson into a revision sheet | [videos/3-prompts-revision](videos/3-prompts-revision/) |
+
 ## The ones I use, and where they come from
 
 All free. Each link goes to the original author.
