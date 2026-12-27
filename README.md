@@ -16,6 +16,10 @@ AI builds what you say, not what you mean. Before any code, I write one page: wh
 
 The steps and prompts behind my test episode "Lalla Maticha f l-hanout" (a tomato and a potato arguing about prices): story, characters, voice, motion, edit. All with Claude and ElevenLabs. [Read the guide](guides/ai-darija-series/).
 
+## Run a Shopify store with Claude
+
+How to connect Claude to your Shopify store, what it can and can't do, the method I'd follow (read first, one question at a time, you approve every change), competitor research, and the official plugins, skills and MCP servers. [Read the guide](guides/claude-shopify/).
+
 ## From my videos
 
 The prompts and links I promise in my videos, one folder per video.
