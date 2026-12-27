@@ -1,6 +1,6 @@
 # Codex: OpenAI's coding agent, even on the free plan
 
-From my Short on Instagram [@liaichi.ai](https://www.instagram.com/liaichi.ai/), Facebook and YouTube (Liaichi AI). The full Codex 101 video in Darija is on YouTube.
+From my Short on Instagram [@liaichi.ai](https://www.instagram.com/liaichi.ai/), Facebook and YouTube (Liaichi AI). The full Codex 101 video in Darija comes out on YouTube on 30 Dec 2026.
 
 Codex is not a normal chat. You give it your project and the task you want, and it writes the code, reviews it, and builds the project with you step by step.
 
@@ -21,7 +21,7 @@ OpenAI gives no number for the free limit. If you use it a lot, the paid plans g
 
 ## How I use it
 
-I use Codex with Claude Code on the same project. More on that in my video on orchestrating agents.
+I use Codex with Claude Code on the same project. More on that in my video on orchestrating agents (coming 3 Jan 2027).
 
 ## Links
 
