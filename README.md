@@ -27,6 +27,7 @@ The prompts and links I promise in my videos, one folder per video.
 | 3 AI skills to learn before 2027 | [videos/3-ai-skills-2027](videos/3-ai-skills-2027/) |
 | 3 n8n words to know | [videos/n8n-3-words](videos/n8n-3-words/) |
 | CLAUDE.md: your rules for Claude Code | [videos/claude-md](videos/claude-md/) |
+| Claude for SEO: Search Console, Composio and 2 skills | [videos/claude-seo](videos/claude-seo/) |
 
 ## The ones I use, and where they come from
 
