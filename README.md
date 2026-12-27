@@ -34,6 +34,7 @@ The prompts and links I promise in my videos, one folder per video.
 | Claude for SEO: Search Console, Composio and 2 skills | [videos/claude-seo](videos/claude-seo/) |
 | Codex: OpenAI's coding agent, even on the free plan | [videos/codex-free](videos/codex-free/) |
 | Claude free got stronger: Sonnet 5.6 | [videos/claude-sonnet-free](videos/claude-sonnet-free/) |
+| Study mode in ChatGPT: let it quiz you | [videos/chatgpt-study-mode](videos/chatgpt-study-mode/) |
 
 ## The ones I use, and where they come from
 
